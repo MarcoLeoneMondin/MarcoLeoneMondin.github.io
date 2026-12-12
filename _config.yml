@@ -32,4 +32,4 @@ months_short: [gen, feb, mar, apr, mag, giu, lug, ago, set, ott, nov, dic]
 
 # File che non fanno parte del sito
 exclude:
-  - LEGGIMI.md
+  - README.md
