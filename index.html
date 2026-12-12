@@ -2,6 +2,11 @@
 layout: default
 ---
 <h1 class="visually-hidden">{{ site.title }}</h1>
+{%- comment %}
+  Su telefono la foto viene ritagliata e si vede la parte centrale.
+  Per spostare il ritaglio cambia il primo numero di object-position:
+  0% mostra il lato sinistro, 50% il centro, 100% il lato destro.
+{%- endcomment %}
 <figure class="home-photo">
-  <img src="{{ '/images/home.jpg' | relative_url }}" alt="Fotografia di Marco Leone Mondin" width="3000" height="2000">
+  <img style="object-position: 50% 50%;" src="{{ '/images/home.jpg' | relative_url }}" alt="Fotografia di Marco Leone Mondin" width="3000" height="2000">
 </figure>
