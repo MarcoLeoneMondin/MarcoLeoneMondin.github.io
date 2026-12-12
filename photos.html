@@ -1,0 +1,21 @@
+---
+layout: default
+title: Photos
+permalink: /photos/
+---
+{%- comment %}
+  Mostra tutte le foto della cartella images/selected/, in ordine di nome.
+  Per aggiungere una foto basta caricarla in quella cartella.
+{%- endcomment %}
+{%- assign photos = site.static_files | where_exp: "file", "file.path contains '/images/selected/'" | sort: "path" %}
+<h1 class="visually-hidden">Photos</h1>
+<div class="photo-grid">
+  {%- for photo in photos %}
+  {%- assign ext = photo.extname | downcase %}
+  {%- if ext == ".jpg" or ext == ".jpeg" or ext == ".png" or ext == ".webp" %}
+  <a class="photo" href="{{ photo.path | relative_url }}">
+    <img src="{{ photo.path | relative_url }}" alt="Fotografia di Marco Leone Mondin" loading="lazy" width="1500" height="1000">
+  </a>
+  {%- endif %}
+  {%- endfor %}
+</div>

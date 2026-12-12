@@ -1,0 +1,35 @@
+# ─────────────────────────────────────────────
+#  Impostazioni generali del sito
+# ─────────────────────────────────────────────
+
+title: Marco Leone Mondin
+description: Il diario pubblico di Marco Leone Mondin. Scritti, fotografie e libri.
+url: "https://marcoleonemondin.com"
+lang: it
+timezone: Europe/Rome
+
+# Indirizzo degli articoli: /blog/2026/titolo-dell-articolo/
+permalink: /blog/:year/:title/
+
+# Link mostrati in fondo alla pagina About
+links:
+  - name: Instagram
+    url: https://www.instagram.com/marcoleonemondin/
+  - name: X
+    url: https://x.com/marcoomondin
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/marco-leone-mondin-018990229
+
+# Email divisa in due parti: il sito la ricompone,
+# così i programmi che cercano indirizzi la trovano più difficilmente.
+email:
+  user: marcoleonemondin
+  domain: gmail.com
+
+# Nomi dei mesi, per scrivere le date in italiano
+months: [gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre]
+months_short: [gen, feb, mar, apr, mag, giu, lug, ago, set, ott, nov, dic]
+
+# File che non fanno parte del sito
+exclude:
+  - LEGGIMI.md

@@ -1,0 +1,28 @@
+---
+layout: default
+title: Blog
+permalink: /blog/
+---
+<div class="column">
+  <h1 class="page-title">Blog</h1>
+
+  {%- if site.posts.size == 0 %}
+  <p class="empty">Il primo articolo arriverà presto.</p>
+  {%- endif %}
+
+  {%- assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+  {%- for year in years %}
+  <section class="group">
+    <h2 class="group-title">{{ year.name }}</h2>
+    <ul class="post-list">
+      {%- for post in year.items %}
+      {%- assign month = post.date | date: "%-m" | minus: 1 %}
+      <li>
+        <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%-d" }} {{ site.months_short[month] }}</time>
+        <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endfor %}
+</div>

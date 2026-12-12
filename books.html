@@ -1,0 +1,61 @@
+---
+layout: default
+title: Books
+permalink: /books/
+---
+{%- assign books = site.data.books %}
+{%- assign reading = books | where: "stato", "in lettura" %}
+{%- assign read = books | where: "stato", "letto" %}
+{%- assign to_read = books | where: "stato", "da leggere" %}
+{%- assign years = read | group_by: "anno" | sort: "name" | reverse %}
+
+<div class="column">
+  <h1 class="page-title">Books</h1>
+  <p class="page-intro">Quello che ho letto, quello che sto leggendo e quello che aspetta sul comodino.</p>
+
+  <div class="book-controls" hidden>
+    <div>Ordina:
+      <button type="button" data-sort="lettura" aria-pressed="true">lettura</button>
+      <button type="button" data-sort="autore" aria-pressed="false">autore</button>
+    </div>
+    <div>Mostra:
+      <button type="button" data-filter="tutti" aria-pressed="true">tutti</button>
+      <button type="button" data-filter="letto" aria-pressed="false">letti</button>
+      <button type="button" data-filter="da leggere" aria-pressed="false">da leggere</button>
+    </div>
+  </div>
+
+  {%- comment %} Elenco in ordine di lettura: funziona anche senza JavaScript. {%- endcomment %}
+  <div id="book-list">
+    {%- if reading.size > 0 %}
+    <section class="group">
+      <h2 class="group-title">In lettura</h2>
+      <ul class="book-list">
+        {%- for book in reading %}{% include book.html book=book %}{% endfor %}
+      </ul>
+    </section>
+    {%- endif %}
+
+    {%- for year in years %}
+    <section class="group">
+      <h2 class="group-title">{% if year.name == "" %}Letti{% else %}{{ year.name }}{% endif %}</h2>
+      <ul class="book-list">
+        {%- for book in year.items %}{% include book.html book=book %}{% endfor %}
+      </ul>
+    </section>
+    {%- endfor %}
+
+    {%- if to_read.size > 0 %}
+    <section class="group">
+      <h2 class="group-title">Da leggere</h2>
+      <ul class="book-list">
+        {%- for book in to_read %}{% include book.html book=book %}{% endfor %}
+      </ul>
+    </section>
+    {%- endif %}
+  </div>
+
+  <p class="book-count">{{ books.size }} libri · {{ read.size }} letti</p>
+</div>
+
+<script id="books-data" type="application/json">{{ books | jsonify }}</script>

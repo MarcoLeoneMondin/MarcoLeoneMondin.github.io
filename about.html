@@ -1,0 +1,33 @@
+---
+layout: default
+title: About
+lang: en
+permalink: /about/
+description: About Marco Leone Mondin.
+---
+<div class="wide about">
+  <div class="about-intro">
+    <h1 class="about-title">About Marco</h1>
+
+    {%- comment %} Testo provvisorio: riscrivilo quando vuoi. {%- endcomment %}
+    <div class="about-text">
+      <p>Hello, I'm Marco. This is my public notebook: a quiet place for the things I write, the photographs I take and the books I read.</p>
+      <p>I write mostly in Italian, about economics, politics, technology and whatever else catches my attention. I photograph streets and the people who live in them. Nothing here follows a schedule. It grows slowly, and it's meant to last.</p>
+    </div>
+  </div>
+
+  <div class="about-photos">
+    <img src="{{ '/images/about-1.jpg' | relative_url }}" alt="Marco Leone Mondin" width="1500" height="1000">
+    <img src="{{ '/images/about-2.jpg' | relative_url }}" alt="Marco Leone Mondin" width="1500" height="1000">
+  </div>
+
+  <div class="about-links">
+    <h2 class="group-title">Elsewhere</h2>
+    <ul>
+      {%- for link in site.links %}
+      <li><a href="{{ link.url }}" rel="me noopener" target="_blank">{{ link.name }}</a></li>
+      {%- endfor %}
+      <li><a class="email" href="#" data-user="{{ site.email.user }}" data-domain="{{ site.email.domain }}">{{ site.email.user }} [at] {{ site.email.domain | replace: ".", " [dot] " }}</a></li>
+    </ul>
+  </div>
+</div>

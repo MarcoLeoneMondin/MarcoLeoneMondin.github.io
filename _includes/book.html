@@ -1,0 +1,9 @@
+<li class="book">
+  <div>
+    <span class="book-title">{{ include.book.titolo }}</span>
+    <span class="book-author">{{ include.book.autore }}</span>
+    {%- if include.book.commento %}
+    <span class="book-note">{{ include.book.commento }}</span>
+    {%- endif %}
+  </div>
+</li>

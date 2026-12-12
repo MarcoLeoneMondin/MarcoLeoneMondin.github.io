@@ -1,0 +1,195 @@
+# ─────────────────────────────────────────────
+#  I miei libri
+# ─────────────────────────────────────────────
+#
+#  Ogni libro inizia con un trattino. Campi:
+#
+#    titolo    obbligatorio
+#    autore    obbligatorio, come vuoi che appaia
+#    cognome   obbligatorio, serve per l'ordine alfabetico
+#    stato     obbligatorio: letto, in lettura, da leggere
+#    anno      solo per i libri letti: l'anno in cui l'hai finito
+#    commento  facoltativo, una riga
+#
+#  Dentro ogni anno i libri appaiono nell'ordine in cui li scrivi qui:
+#  metti in cima l'ultimo letto.
+#
+#  Se un testo contiene i due punti (:), mettilo tra virgolette.
+#  Esempio:   commento: "Una frase: con i due punti"
+
+
+# ── In lettura ───────────────────────────────
+
+- titolo: Il giocatore
+  autore: Fëdor Dostoevskij
+  cognome: Dostoevskij
+  stato: in lettura
+
+- titolo: Il nodo di Gordio
+  autore: Ernst Jünger e Carl Schmitt
+  cognome: Jünger
+  stato: in lettura
+
+
+# ── Letti ────────────────────────────────────
+
+- titolo: Il deserto dei Tartari
+  autore: Dino Buzzati
+  cognome: Buzzati
+  stato: letto
+  anno: 2026
+
+- titolo: Lo straniero
+  autore: Albert Camus
+  cognome: Camus
+  stato: letto
+  anno: 2026
+
+- titolo: Il processo
+  autore: Franz Kafka
+  cognome: Kafka
+  stato: letto
+  anno: 2026
+
+- titolo: Le città invisibili
+  autore: Italo Calvino
+  cognome: Calvino
+  stato: letto
+  anno: 2026
+
+- titolo: Una cosa divertente che non farò mai più
+  autore: David Foster Wallace
+  cognome: Wallace
+  stato: letto
+  anno: 2026
+
+- titolo: Cent'anni di solitudine
+  autore: Gabriel García Márquez
+  cognome: García Márquez
+  stato: letto
+  anno: 2026
+
+- titolo: L'Agnese va a morire
+  autore: Renata Viganò
+  cognome: Viganò
+  stato: letto
+  anno: 2026
+
+- titolo: Lo Hobbit
+  autore: J.R.R. Tolkien
+  cognome: Tolkien
+  stato: letto
+  anno: 2026
+
+- titolo: Cuore di tenebra
+  autore: Joseph Conrad
+  cognome: Conrad
+  stato: letto
+  anno: 2026
+
+- titolo: La Cina contemporanea
+  autore: Guido Samarani
+  cognome: Samarani
+  stato: letto
+  anno: 2026
+
+- titolo: Psicopolitica
+  autore: Byung-Chul Han
+  cognome: Han
+  stato: letto
+  anno: 2025
+
+- titolo: Le mie prigioni
+  autore: Silvio Pellico
+  cognome: Pellico
+  stato: letto
+  anno: 2025
+
+- titolo: Una donna
+  autore: Sibilla Aleramo
+  cognome: Aleramo
+  stato: letto
+  anno: 2025
+
+- titolo: Un anno sull'altipiano
+  autore: Emilio Lussu
+  cognome: Lussu
+  stato: letto
+  anno: 2025
+
+- titolo: Il visconte dimezzato
+  autore: Italo Calvino
+  cognome: Calvino
+  stato: letto
+  anno: 2025
+
+- titolo: Il segreto del Bosco Vecchio
+  autore: Dino Buzzati
+  cognome: Buzzati
+  stato: letto
+  anno: 2024
+
+- titolo: Se questo è un uomo
+  autore: Primo Levi
+  cognome: Levi
+  stato: letto
+  anno: 2024
+
+- titolo: Storia di Tönle
+  autore: Mario Rigoni Stern
+  cognome: Rigoni Stern
+  stato: letto
+  anno: 2024
+
+
+# ── Da leggere ───────────────────────────────
+
+- titolo: I fratelli Karamazov
+  autore: Fëdor Dostoevskij
+  cognome: Dostoevskij
+  stato: da leggere
+
+- titolo: L'isola del giorno prima
+  autore: Umberto Eco
+  cognome: Eco
+  stato: da leggere
+
+- titolo: La distruzione degli Ebrei d'Europa
+  autore: Raul Hilberg
+  cognome: Hilberg
+  stato: da leggere
+
+- titolo: Padri e figli
+  autore: Ivan Turgenev
+  cognome: Turgenev
+  stato: da leggere
+
+- titolo: Il rosso e il nero
+  autore: Stendhal
+  cognome: Stendhal
+  stato: da leggere
+
+- titolo: Quer pasticciaccio brutto de via Merulana
+  autore: Carlo Emilio Gadda
+  cognome: Gadda
+  stato: da leggere
+
+- titolo: Siddharta
+  autore: Hermann Hesse
+  cognome: Hesse
+  stato: da leggere
+
+- titolo: Lolita
+  autore: Vladimir Nabokov
+  cognome: Nabokov
+  stato: da leggere
+
+- titolo: L'Aleph
+  autore: Jorge Luis Borges
+  cognome: Borges
+  stato: da leggere
+
+- titolo: Il capitale nel XXI secolo
+  autore: Thomas Piketty
+  cognome: Piketty
+  stato: da leggere
