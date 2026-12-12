@@ -435,8 +435,15 @@ body.no-scroll { overflow: hidden; }
   .photo-grid { grid-template-columns: 1fr; }
   .about-photos { grid-template-columns: 1fr; }
 
+  /* Su telefono la foto riempie lo schermo: si vede la parte centrale */
   .home-photo { padding: 0; }
-  .home-photo img { max-height: none; }
+  .home-photo img {
+    height: calc(100vh - 220px);
+    height: calc(100svh - 220px);
+    max-height: none;
+    aspect-ratio: auto;
+  }
+  .site-main:has(.home-photo) + .site-footer { padding-top: 24px; padding-bottom: 24px; }
 
   .lightbox img { max-width: 100vw; max-height: calc(100vh - 140px); }
   .lightbox .lightbox-prev, .lightbox .lightbox-next { top: auto; bottom: 4px; transform: none; }
