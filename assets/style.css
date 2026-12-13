@@ -435,8 +435,6 @@ body.no-scroll { overflow: hidden; }
   .photo-grid { grid-template-columns: 1fr; }
   .about-photos { grid-template-columns: 1fr; }
 
-  /* Su telefono la foto riempie lo schermo: si vede la parte centrale */
-  .home-photo { padding: 0; }
   .home-photo img {
     height: calc(100vh - 220px);
     height: calc(100svh - 220px);
