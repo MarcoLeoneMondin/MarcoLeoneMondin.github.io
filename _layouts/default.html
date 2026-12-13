@@ -1,5 +1,7 @@
 <!DOCTYPE html>
+
 <html lang="{{ page.lang | default: site.lang }}">
+  
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,6 +23,7 @@
   <script src="{{ '/assets/site.js' | relative_url }}" defer></script>
   {%- include analytics.html %}
 </head>
+  
 <body>
   <header class="site-header">
     <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
@@ -31,13 +34,12 @@
       <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
     </nav>
   </header>
-
   <main class="site-main">
     {{ content }}
   </main>
-
   <footer class="site-footer">
     © {{ site.time | date: "%Y" }} {{ site.title }}
   </footer>
 </body>
+  
 </html>
