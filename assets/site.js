@@ -1,10 +1,3 @@
-/* ─────────────────────────────────────────────
-   Marco Leone Mondin · le poche righe di JavaScript del sito
-   1. ricompone l'email nella pagina About
-   2. ordina e filtra i libri nella pagina Books
-   3. apre le foto a schermo intero nella pagina Photos
-   ───────────────────────────────────────────── */
-
 (function () {
   "use strict";
 
