@@ -52,15 +52,15 @@ Apri `_data/books.yml`, clicca la matita e copia un blocco come questo nel punto
 - title: Il nome della rosa
   author: Umberto Eco
   surname: Eco
-  status: letto
+  status: read
   year: 2026
   comment: Una riga, se ho qualcosa da dire.
 ```
 
-Lo `status` può essere `letto`, `in lettura` o `da leggere`. Il campo `year` serve solo per i letti, il `comment` è facoltativo.
+Lo `status` può essere `read` (letto), `reading` (in lettura) o `to read` (da leggere). Il campo `year` serve solo per i letti, il `comment` è facoltativo.
 Attenzione agli spazi: le righe dopo la prima iniziano con due spazi. Se un testo contiene i due punti, mettilo tra virgolette.
 
-Quando finisci un libro, cambia `in lettura` in `letto` e aggiungi la riga `year`.
+Quando finisci un libro, cambia `reading` in `read` e aggiungi la riga `year`.
 
 ## Aggiungere una foto
 

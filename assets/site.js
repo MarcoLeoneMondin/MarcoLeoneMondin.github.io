@@ -24,7 +24,7 @@
     if (!list || !data || !controls) return;
 
     var books = JSON.parse(data.textContent);
-    var state = { sort: "lettura", filter: "tutti" };
+    var state = { sort: "date", filter: "all" };
 
     controls.hidden = false;
 
@@ -44,23 +44,23 @@
 
     function render() {
       var visible = books.filter(function (book) {
-        return state.filter === "tutti" || book.status === state.filter;
+        return state.filter === "all" || book.status === state.filter;
       });
 
       list.textContent = "";
 
-      if (state.sort === "lettura") {
-        addGroup("In lettura", withStatus(visible, "in lettura"), false);
+      if (state.sort === "date") {
+        addGroup("Reading", withStatus(visible, "reading"), false);
 
-        var read = withStatus(visible, "letto");
+        var read = withStatus(visible, "read");
         var years = unique(read.map(function (book) { return book.year || ""; }));
         years.sort(function (a, b) { return b - a; });
         years.forEach(function (year) {
           var items = read.filter(function (book) { return (book.year || "") === year; });
-          addGroup(year === "" ? "Letti" : String(year), items, false);
+          addGroup(year === "" ? "Read" : String(year), items, false);
         });
 
-        addGroup("Da leggere", withStatus(visible, "da leggere"), false);
+        addGroup("To read", withStatus(visible, "to read"), false);
       } else {
         var sorted = visible.slice().sort(function (a, b) {
           return compare(surname(a), surname(b)) || compare(a.title, b.title);
@@ -74,7 +74,7 @@
       if (!list.children.length) {
         var empty = document.createElement("p");
         empty.className = "empty";
-        empty.textContent = "Nessun libro.";
+        empty.textContent = "No books.";
         list.appendChild(empty);
       }
     }
@@ -101,7 +101,7 @@
     }
 
     function statusLabel(book) {
-      if (book.status === "letto") return book.year ? "letto nel " + book.year : "letto";
+      if (book.status === "read") return book.year ? "read in " + book.year : "read";
       return book.status;
     }
 

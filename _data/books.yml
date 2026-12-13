@@ -7,7 +7,7 @@
 #    title     obbligatorio
 #    author    obbligatorio, come vuoi che appaia
 #    surname   obbligatorio, serve per l'ordine alfabetico
-#    status    obbligatorio: letto, in lettura, da leggere
+#    status    obbligatorio: read, reading, to read
 #    year      solo per i libri letti: l'anno in cui l'hai finito
 #    comment   facoltativo, una riga
 #
@@ -18,178 +18,178 @@
 #  Esempio:   comment: "Una frase: con i due punti"
 
 
-# ── In lettura ───────────────────────────────
+# ── Reading ──────────────────────────────────
 
 - title: Il giocatore
   author: Fëdor Dostoevskij
   surname: Dostoevskij
-  status: in lettura
+  status: reading
 
 - title: Il nodo di Gordio
   author: Ernst Jünger, Carl Schmitt
   surname: Jünger
-  status: in lettura
+  status: reading
 
 
-# ── Letti ────────────────────────────────────
+# ── Read ─────────────────────────────────────
 
 - title: Il deserto dei Tartari
   author: Dino Buzzati
   surname: Buzzati
-  status: letto
+  status: read
   year: 2026
 
 - title: Lo straniero
   author: Albert Camus
   surname: Camus
-  status: letto
+  status: read
   year: 2026
 
 - title: Il processo
   author: Franz Kafka
   surname: Kafka
-  status: letto
+  status: read
   year: 2026
 
 - title: Le città invisibili
   author: Italo Calvino
   surname: Calvino
-  status: letto
+  status: read
   year: 2026
 
 - title: Una cosa divertente che non farò mai più
   author: David Foster Wallace
   surname: Wallace
-  status: letto
+  status: read
   year: 2026
 
 - title: Cent'anni di solitudine
   author: Gabriel García Márquez
   surname: García Márquez
-  status: letto
+  status: read
   year: 2026
 
 - title: L'Agnese va a morire
   author: Renata Viganò
   surname: Viganò
-  status: letto
+  status: read
   year: 2026
 
 - title: Lo Hobbit
   author: J.R.R. Tolkien
   surname: Tolkien
-  status: letto
+  status: read
   year: 2026
 
 - title: Cuore di tenebra
   author: Joseph Conrad
   surname: Conrad
-  status: letto
+  status: read
   year: 2026
 
 - title: La Cina contemporanea
   author: Guido Samarani
   surname: Samarani
-  status: letto
+  status: read
   year: 2026
 
 - title: Psicopolitica
   author: Byung-Chul Han
   surname: Han
-  status: letto
+  status: read
   year: 2025
 
 - title: Le mie prigioni
   author: Silvio Pellico
   surname: Pellico
-  status: letto
+  status: read
   year: 2025
 
 - title: Una donna
   author: Sibilla Aleramo
   surname: Aleramo
-  status: letto
+  status: read
   year: 2025
 
 - title: Un anno sull'altipiano
   author: Emilio Lussu
   surname: Lussu
-  status: letto
+  status: read
   year: 2025
 
 - title: Il visconte dimezzato
   author: Italo Calvino
   surname: Calvino
-  status: letto
+  status: read
   year: 2025
 
 - title: Il segreto del Bosco Vecchio
   author: Dino Buzzati
   surname: Buzzati
-  status: letto
+  status: read
   year: 2024
 
 - title: Se questo è un uomo
   author: Primo Levi
   surname: Levi
-  status: letto
+  status: read
   year: 2024
 
 - title: Storia di Tönle
   author: Mario Rigoni Stern
   surname: Rigoni Stern
-  status: letto
+  status: read
   year: 2024
 
 
-# ── Da leggere ───────────────────────────────
+# ── To read ──────────────────────────────────
 
 - title: I fratelli Karamazov
   author: Fëdor Dostoevskij
   surname: Dostoevskij
-  status: da leggere
+  status: to read
 
 - title: L'isola del giorno prima
   author: Umberto Eco
   surname: Eco
-  status: da leggere
+  status: to read
 
 - title: La distruzione degli Ebrei d'Europa
   author: Raul Hilberg
   surname: Hilberg
-  status: da leggere
+  status: to read
 
 - title: Padri e figli
   author: Ivan Turgenev
   surname: Turgenev
-  status: da leggere
+  status: to read
 
 - title: Il rosso e il nero
   author: Stendhal
   surname: Stendhal
-  status: da leggere
+  status: to read
 
 - title: Quer pasticciaccio brutto de via Merulana
   author: Carlo Emilio Gadda
   surname: Gadda
-  status: da leggere
+  status: to read
 
 - title: Siddharta
   author: Hermann Hesse
   surname: Hesse
-  status: da leggere
+  status: to read
 
 - title: Lolita
   author: Vladimir Nabokov
   surname: Nabokov
-  status: da leggere
+  status: to read
 
 - title: L'Aleph
   author: Jorge Luis Borges
   surname: Borges
-  status: da leggere
+  status: to read
 
 - title: Il capitale nel XXI secolo
   author: Thomas Piketty
   surname: Piketty
-  status: da leggere
+  status: to read
