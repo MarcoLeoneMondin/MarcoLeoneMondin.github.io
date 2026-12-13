@@ -3,10 +3,6 @@ layout: default
 title: Photos
 permalink: /photos/
 ---
-{%- comment %}
-  Mostra tutte le foto della cartella images/selected/, in ordine di nome.
-  Per aggiungere una foto basta caricarla in quella cartella.
-{%- endcomment %}
 {%- assign photos = site.static_files | where_exp: "file", "file.path contains '/images/selected/'" | sort: "path" %}
 <h1 class="visually-hidden">Photos</h1>
 <div class="photo-grid">
