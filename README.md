@@ -1,7 +1,5 @@
 # Il mio sito
 
-Questo file non compare sul sito: è solo un promemoria per me.
-
 ## Com'è fatto
 
 ```
@@ -71,7 +69,3 @@ Quando finisci un libro, cambia `in lettura` in `letto` e aggiungi l'anno.
 
 Le foto appaiono in ordine di nome: `01.jpg`, `02.jpg`, … Per mettere una foto tra la 05 e la 06 puoi chiamarla `05b.jpg`.
 I nomi devono essere in minuscolo, senza spazi né accenti.
-
-## Statistiche
-
-Il codice di Cloudflare Web Analytics va incollato in `_includes/analytics.html`.
