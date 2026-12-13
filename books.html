@@ -4,10 +4,10 @@ title: Books
 permalink: /books/
 ---
 {%- assign books = site.data.books %}
-{%- assign reading = books | where: "stato", "in lettura" %}
-{%- assign read = books | where: "stato", "letto" %}
-{%- assign to_read = books | where: "stato", "da leggere" %}
-{%- assign years = read | group_by: "anno" | sort: "name" | reverse %}
+{%- assign reading = books | where: "status", "in lettura" %}
+{%- assign read = books | where: "status", "letto" %}
+{%- assign to_read = books | where: "status", "da leggere" %}
+{%- assign years = read | group_by: "year" | sort: "name" | reverse %}
 
 <div class="column">
   <h1 class="page-title">Books</h1>

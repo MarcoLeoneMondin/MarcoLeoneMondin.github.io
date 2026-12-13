@@ -44,7 +44,7 @@
 
     function render() {
       var visible = books.filter(function (book) {
-        return state.filter === "tutti" || book.stato === state.filter;
+        return state.filter === "tutti" || book.status === state.filter;
       });
 
       list.textContent = "";
@@ -53,17 +53,17 @@
         addGroup("In lettura", withStatus(visible, "in lettura"), false);
 
         var read = withStatus(visible, "letto");
-        var years = unique(read.map(function (book) { return book.anno || ""; }));
+        var years = unique(read.map(function (book) { return book.year || ""; }));
         years.sort(function (a, b) { return b - a; });
         years.forEach(function (year) {
-          var items = read.filter(function (book) { return (book.anno || "") === year; });
+          var items = read.filter(function (book) { return (book.year || "") === year; });
           addGroup(year === "" ? "Letti" : String(year), items, false);
         });
 
         addGroup("Da leggere", withStatus(visible, "da leggere"), false);
       } else {
         var sorted = visible.slice().sort(function (a, b) {
-          return compare(surname(a), surname(b)) || compare(a.titolo, b.titolo);
+          return compare(surname(a), surname(b)) || compare(a.title, b.title);
         });
         var letters = unique(sorted.map(initial));
         letters.forEach(function (letter) {
@@ -92,25 +92,25 @@
     function bookItem(book, showStatus) {
       var li = element("li", "book");
       var main = element("div");
-      main.appendChild(element("span", "book-title", book.titolo));
-      main.appendChild(element("span", "book-author", book.autore));
-      if (book.commento) main.appendChild(element("span", "book-note", book.commento));
+      main.appendChild(element("span", "book-title", book.title));
+      main.appendChild(element("span", "book-author", book.author));
+      if (book.comment) main.appendChild(element("span", "book-note", book.comment));
       li.appendChild(main);
       if (showStatus) li.appendChild(element("span", "book-status", statusLabel(book)));
       return li;
     }
 
     function statusLabel(book) {
-      if (book.stato === "letto") return book.anno ? "letto nel " + book.anno : "letto";
-      return book.stato;
+      if (book.status === "letto") return book.year ? "letto nel " + book.year : "letto";
+      return book.status;
     }
 
     function withStatus(items, status) {
-      return items.filter(function (book) { return book.stato === status; });
+      return items.filter(function (book) { return book.status === status; });
     }
 
     function surname(book) {
-      return book.cognome || String(book.autore || "").split(" ").pop();
+      return book.surname || String(book.author || "").split(" ").pop();
     }
 
     function initial(book) {
