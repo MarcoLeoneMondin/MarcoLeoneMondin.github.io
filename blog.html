@@ -7,7 +7,7 @@ permalink: /blog/
   <h1 class="page-title">Blog</h1>
 
   {%- if site.posts.size == 0 %}
-  <p class="empty">Il primo articolo arriverà presto.</p>
+  <p class="empty">Work in progress.</p>
   {%- endif %}
 
   {%- assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
