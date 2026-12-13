@@ -1,0 +1,9 @@
+<li class="book">
+  <div>
+    <span class="book-title">{{ include.book.title | escape }}</span>
+    <span class="book-author">{{ include.book.author | escape }}</span>
+    {%- if include.book.comment %}
+    <span class="book-note">{{ include.book.comment | escape }}</span>
+    {%- endif %}
+  </div>
+</li>
